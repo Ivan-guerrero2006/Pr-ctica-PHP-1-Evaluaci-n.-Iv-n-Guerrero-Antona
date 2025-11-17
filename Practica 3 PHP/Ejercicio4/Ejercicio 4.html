@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 4</title>
+    <style>
+        form {
+            font-size: large;
+        }
+        .boton {
+            height: 30px;
+            font-size: large;
+            border-radius: 0px;
+            border: 1px solid black;
+        }
+        input {
+            height: 20px;
+            margin: 2.5px;
+        }
+    </style>
+</head>
+<body>
+    <form action="ejercicio4.php" method="post">
+        <h2>Agenda Virtual PHP</h2>
+        <h1>Contactos</h1>
+        <p>Para guardar presione el boton</p>
+        Nombre: <input type="text" name="nombre"><br>
+        Trabajo: <input type="text" name="trabajo"><br>
+        Teléfono: <input type="number" name="telefono"><br>
+        Dirección: <input type="text" name="direccion"><br>
+        Otras: <input type="text" name="otras"><br>
+
+        <input class="boton" type = "submit" value = "Guardar!">
+        <input class="boton" type = "reset" value = "Reset">
+    </form>
+    <h2>Buscar contacto</h2>
+    <form action="buscar.php" method="get">
+        Nombre del contacto: <input type="text" name="nombre">
+        <input type="submit" value="Buscar">
+    </form>
+    <h2>Mostrar agenda de contactos</h2>
+    <form action="mostrar.php" method="get">
+    <input type="submit" value="Mostrar agenda">
+    </form>
+</body>
+</html>

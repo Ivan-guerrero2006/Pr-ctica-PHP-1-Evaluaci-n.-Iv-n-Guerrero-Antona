@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 3</title>
+    <style>
+        form {
+            border: solid 2px black;
+        }
+        fieldset {
+            border: none;
+        }
+        .izquierda{
+            float:left;
+        }
+        .derecha{
+
+            float:left;
+        }
+    </style>
+</head>
+<body>
+    <form action="datos_alumno.php" method="post">
+        <fieldset>
+            <div class="izquierda"> 
+            DATOS DEL ALUMNO
+            <p>Introduzca su nombre:</p><input type="text" name="nombre"><br>
+            <p>Introduzca su teléfono:</p><input type="number" name="telefono">
+            Matriculado<input type="checkbox" name="matriculado"><br>
+            Mostrar datos: <br>
+            <select name="datos">
+                <option value="pantalla">Por Pantalla</option>
+                <option value="archivo">En Archivo datos.txt</option>
+            </select>
+            </div>
+            <br>
+            <div class="derecha">
+            <center>Enseñanza:</center>
+                <label>Secundaria<input type="radio" name="Enseñanza" value="Secundaria"></label>
+                <label>Ciclo Medio<input type="radio" name="Enseñanza" value="Ciclo Medio"></label><br>
+                <label>Bachillerato<input type="radio" name="Enseñanza" value="Bachillerato"></label>
+                <label>Ciclo superior<input type="radio" name="Enseñanza" value="Ciclo superior"></label>
+            </label>
+            </div>
+        </fieldset>
+        <input type="submit" value="Enviar datos">
+    </form>
+</body>
+</html>
